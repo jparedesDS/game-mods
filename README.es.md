@@ -72,7 +72,7 @@ caídas medidos en el juego contra el original.
 ## Cómo jugar
 
 1. Abre el mapa en la Workshop de Steam y pulsa **Suscribirse**.
-2. En CS2, entra en **Jugar → Mapas de la Workshop**, elígelo e inicia la partida.
+2. En CS2, entra en **Jugar → Mapas del Workshop**, elígelo e inicia la partida.
 
 No hay que instalar nada más ni escribir nada en la consola: cada mapa trae sus reglas.
 
