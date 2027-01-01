@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/mods-4-ffc400?labelColor=121316" alt="4 mods">
+  <img src="https://img.shields.io/badge/mods-5-ffc400?labelColor=121316" alt="5 mods">
   <img src="https://img.shields.io/badge/juego-Counter--Strike_2-ffc400?labelColor=121316" alt="Counter-Strike 2">
   <img src="https://img.shields.io/badge/precio-gratis-ffc400?labelColor=121316" alt="Gratis">
   <img src="https://img.shields.io/badge/telemetría-ninguna-ffc400?labelColor=121316" alt="Sin telemetría">
@@ -29,6 +29,7 @@ conseguirlo. Counter-Strike 2 es el primero, y cada juego tendrá su carpeta.
 | **[HE_TENNIS](counter-strike-2/he_tennis/README.md)** | El clásico de CS 1.6, a escala 1:1 | 5 contra 5 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866267780) |
 | **[HE_TENNIS_CS2](counter-strike-2/he_tennis_cs2/README.md)** | La misma pista, de cristal y en una azotea al atardecer | 5 contra 5 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866268084) |
 | **[SCOUTZKNIVEZ_GRAVITY_V2](counter-strike-2/scoutzknivez_gravity_v2/README.md)** | El clásico de CS 1.6, a escala 1:1: scouts, cuchillos y poca gravedad | Hasta 34 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866585646) |
+| **[PRO POV SOCCER](counter-strike-2/propov_soccer/README.md)** | Soccer Jam, el mod de fútbol de CS 1.6, en un estadio nuevo | 5 contra 5 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3867986753) |
 
 Todos forman parte de **[propovcs2.com](https://propovcs2.com/)**, la web con los ajustes, las miras y los POV de los profesionales.
 La página de cada mapa está en inglés.
@@ -69,6 +70,15 @@ caídas medidos en el juego contra el original.
 
 **[Ver el mapa](counter-strike-2/scoutzknivez_gravity_v2/README.md)** · [Jugarlo en Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3866585646)
 
+### PRO POV SOCCER
+
+<a href="counter-strike-2/propov_soccer/README.md"><img src="counter-strike-2/propov_soccer/preview.webp" alt="Una carrera con el balón en PRO POV SOCCER, un chut y el gol, con fuegos artificiales y confeti" width="100%"></a>
+
+Cinco contra cinco, con cuchillos y un balón: se te pega, lo chutas y le das curva. El campo, el balón y las reglas de Soccer Jam,
+ahora en un estadio lleno y de noche.
+
+**[Ver el mapa](counter-strike-2/propov_soccer/README.md)** · [Jugarlo en Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3867986753)
+
 ## Cómo jugar
 
 1. Abre el mapa en la Workshop de Steam y pulsa **Suscribirse**.
@@ -103,6 +113,7 @@ Si te gustan, vota los mapas en la Workshop: es gratis y ayuda a que otros los e
   [dímelo](https://github.com/jparedesDS/game-mods/issues) y lo pongo aquí. Las capturas de 1.6 son de [GameMaps](http://www.gamemaps.com/details/12445).
 - **SCOUTZKNIVEZ_GRAVITY_V2** de 1.6 es de **Joey** (Dragonjoey14), y esta versión se publica con permiso. Se basa en `scoutzknivez`,
   cuyo autor no aparece en el archivo.
+- **PRO POV SOCCER** se basa en [Soccer Jam](https://gamebanana.com/tools/5939) 2.07a para Counter-Strike 1.6, de **OneEyed**.
 
 Puedes compartir las imágenes y los textos de este repositorio si lo enlazas. No vuelvas a subir los mapas como tuyos, por favor. Los
 nombres y el logo de PRO POV y PROPOVCS2 no son de uso libre.

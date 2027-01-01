@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/mods-4-ffc400?labelColor=121316" alt="4 mods">
+  <img src="https://img.shields.io/badge/mods-5-ffc400?labelColor=121316" alt="5 mods">
   <img src="https://img.shields.io/badge/game-Counter--Strike_2-ffc400?labelColor=121316" alt="Counter-Strike 2">
   <img src="https://img.shields.io/badge/price-free-ffc400?labelColor=121316" alt="Free">
   <img src="https://img.shields.io/badge/telemetry-none-ffc400?labelColor=121316" alt="No telemetry">
@@ -29,6 +29,7 @@ plays and where to get it. Counter-Strike 2 is the first one, and each game gets
 | **[HE_TENNIS](counter-strike-2/he_tennis/README.md)** | The CS 1.6 classic, rebuilt 1:1 | 5v5 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866267780) |
 | **[HE_TENNIS_CS2](counter-strike-2/he_tennis_cs2/README.md)** | The same court in glass, on a rooftop at sunset | 5v5 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866268084) |
 | **[SCOUTZKNIVEZ_GRAVITY_V2](counter-strike-2/scoutzknivez_gravity_v2/README.md)** | The CS 1.6 classic, rebuilt 1:1: scouts, knives and low gravity | Up to 34 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866585646) |
+| **[PRO POV SOCCER](counter-strike-2/propov_soccer/README.md)** | Soccer Jam, the CS 1.6 soccer mod, in a new stadium | 5v5 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3867986753) |
 
 They are all part of **[propovcs2.com](https://propovcs2.com/)**, the site with the settings, crosshairs and POVs of the pros.
 
@@ -68,6 +69,15 @@ measured in the game against the original.
 
 **[See the map](counter-strike-2/scoutzknivez_gravity_v2/README.md)** · [Play it on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3866585646)
 
+### PRO POV SOCCER
+
+<a href="counter-strike-2/propov_soccer/README.md"><img src="counter-strike-2/propov_soccer/preview.webp" alt="Running with the ball in PRO POV SOCCER, a kick, and the goal with fireworks and confetti" width="100%"></a>
+
+Five against five with knives and one ball: it sticks to you, you kick it and you bend it. The field, the ball and the rules of
+Soccer Jam, now in a full stadium at night.
+
+**[See the map](counter-strike-2/propov_soccer/README.md)** · [Play it on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3867986753)
+
 ## Play one
 
 1. Open the map on the Steam Workshop and press **Subscribe**.
@@ -102,6 +112,7 @@ If you enjoy them, rate the maps on the Workshop: it is free and it helps other 
   [tell me](https://github.com/jparedesDS/game-mods/issues) and the credit goes here. The 1.6 screenshots come from [GameMaps](http://www.gamemaps.com/details/12445).
 - **SCOUTZKNIVEZ_GRAVITY_V2** for 1.6 is by **Joey** (Dragonjoey14), and this version is published with permission. It is based on `scoutzknivez`,
   whose author is not named in the file.
+- **PRO POV SOCCER** is based on [Soccer Jam](https://gamebanana.com/tools/5939) 2.07a for Counter-Strike 1.6, by **OneEyed**.
 
 You can share the pictures and the texts of this repository if you link to it. Please do not upload the maps again as your own. The
 PRO POV and PROPOVCS2 names and logo are not free to use.
