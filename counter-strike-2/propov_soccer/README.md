@@ -42,7 +42,8 @@ The first team to score 15 goals wins. Then come the awards, the teams are shuff
 
 You do not have to remember them: they show up on screen when you choose a team.
 
-**Mind the chicken.** Each team has one on top of its goal. It strikes rivals who come close: shoot from outside.
+**The goals defend themselves.** As in 1.6, a bolt strikes rivals who come close, and one is enough for whoever has the ball: shoot from
+outside.
 
 ## What is the same
 
@@ -60,16 +61,19 @@ The field, the goals, the lines and the spawns are where they were.
 ## What is new
 
 - **The stadium.** Two full stands in the colors of the teams, floodlights, a night sky and a giant scoreboard.
-- **The goals.** Fireworks, confetti in the color of the team and a crowd that shouts.
+- **The grass.** Modeled blade by blade, mowed in stripes and with painted lines.
+- **The boards.** They say what you have always heard: GG EZ, RUSH B, FIRE IN THE HOLE!
+- **The goals.** Fireworks, confetti in the color of the team, a crowd that shouts and a giant chicken on top of the net.
 - **Your chicken.** If your own pet chicken is on the field when you score, it is the one that celebrates.
 - **The turbo.** It lasts while you hold Shift. In 1.6, one press spent the whole bar.
+- **The upgrades.** The menu tells you how much experience you have to spend.
 
 ## Pictures
 
 <p align="center">
-  <img src="ball.jpg" alt="The ball on the center line, with the stadium behind it" width="49%">
   <img src="goal.jpg" alt="A goal: fireworks, confetti and a chicken on top of the net" width="49%">
-  <img src="you-have-the-ball.jpg" alt="You have the ball: it goes in front of you, with the curve and the turbo below" width="49%">
+  <img src="lightning.jpg" alt="The bolt of the goal strikes a player who came too close with the ball" width="49%">
+  <img src="you-have-the-ball.jpg" alt="You have the ball: the curve and the turbo below, and the upgrades menu on the left" width="49%">
   <img src="controls.jpg" alt="The window with the controls and the upgrades, when you choose a team" width="49%">
 </p>
 

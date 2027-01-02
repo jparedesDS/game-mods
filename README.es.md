@@ -25,7 +25,7 @@ conseguirlo. Counter-Strike 2 es el primero, y cada juego tendrá su carpeta.
 
 | Mapa | Qué es | Jugadores | Jugar |
 |---|---|---|---|
-| **[PROPOVCS2 LAB](counter-strike-2/propovcs2-lab/README.md)** | Puntería y calentamiento, con una escalera sin final | 1 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866184653) |
+| **[PROPOVCS2 LAB](counter-strike-2/propovcs2-lab/README.md)** | Puntería y calentamiento: 12 modos, también para la AWP | 1 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866184653) |
 | **[HE_TENNIS](counter-strike-2/he_tennis/README.md)** | El clásico de CS 1.6, a escala 1:1 | 5 contra 5 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866267780) |
 | **[HE_TENNIS_CS2](counter-strike-2/he_tennis_cs2/README.md)** | La misma pista, de cristal y en una azotea al atardecer | 5 contra 5 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866268084) |
 | **[SCOUTZKNIVEZ_GRAVITY_V2](counter-strike-2/scoutzknivez_gravity_v2/README.md)** | El clásico de CS 1.6, a escala 1:1: scouts, cuchillos y poca gravedad | Hasta 34 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866585646) |
@@ -36,10 +36,10 @@ La página de cada mapa está en inglés.
 
 ### PROPOVCS2 LAB
 
-<a href="counter-strike-2/propovcs2-lab/README.md"><img src="counter-strike-2/propovcs2-lab/preview.webp" alt="Disparando a pelotas amarillas en PROPOVCS2 LAB: GRID, SIX y MICRO, uno tras otro" width="100%"></a>
+<a href="counter-strike-2/propovcs2-lab/README.md"><img src="counter-strike-2/propovcs2-lab/preview.webp" alt="Los doce modos de PROPOVCS2 LAB, uno tras otro, de GRID a AWP HOLD" width="100%"></a>
 
-Ocho modos de puntería y nada que estorbe: dispara a un botón y empieza. **LADDER MODE** sube un nivel cada ocho modos y no
-tiene final. Al caer te da un código, y con él tu nombre entra en [la tabla](https://propovcs2.com/es/ladder/), sin cuenta.
+Doce modos de puntería y nada que estorbe: dispara a un botón y empieza. **WARM UP** pasa por ocho de ellos en menos de tres
+minutos, y hay tiros rápidos y ángulos pensados para la AWP. Al acabar, estima a qué nivel de FACEIT corresponde tu puntería.
 
 **[Ver el mapa](counter-strike-2/propovcs2-lab/README.md)** · [Jugarlo en Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3866184653)
 
@@ -65,14 +65,14 @@ entra de lado y no ciega a ningún equipo.
 
 <a href="counter-strike-2/scoutzknivez_gravity_v2/README.md"><img src="counter-strike-2/scoutzknivez_gravity_v2/preview.webp" alt="El mapa en 1.6 y, después, saltos largos con el scout en CS2" width="100%"></a>
 
-Un scout, un cuchillo y casi sin gravedad. Las mismas paredes, texturas y sombras que en 1.6, y los saltos, los disparos y las
-caídas medidos en el juego contra el original.
+Un scout, un cuchillo y casi sin gravedad. Las mismas paredes, texturas y sombras y el mismo cielo que en 1.6, y los saltos, los
+disparos y las caídas medidos en el juego contra el original.
 
 **[Ver el mapa](counter-strike-2/scoutzknivez_gravity_v2/README.md)** · [Jugarlo en Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3866585646)
 
 ### PRO POV SOCCER
 
-<a href="counter-strike-2/propov_soccer/README.md"><img src="counter-strike-2/propov_soccer/preview.webp" alt="Una carrera con el balón en PRO POV SOCCER, un chut y el gol, con fuegos artificiales y confeti" width="100%"></a>
+<a href="counter-strike-2/propov_soccer/README.md"><img src="counter-strike-2/propov_soccer/preview.webp" alt="Una falta con curva que pasa la barrera en PRO POV SOCCER, el gol y una gallina gigante sobre la red, con fuegos artificiales y confeti" width="100%"></a>
 
 Cinco contra cinco, con cuchillos y un balón: se te pega, lo chutas y le das curva. El campo, el balón y las reglas de Soccer Jam,
 ahora en un estadio lleno y de noche.

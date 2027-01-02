@@ -7,8 +7,8 @@ counter-strike-2/
   he_tennis/
     README.md       what it is, how to play it and where to get it
     cover.jpg       1280 × 720
-    preview.webp    about 10 seconds, 800 × 450, without sound, under 5 MB
-    *.jpg           four pictures from the game, 1280 × 720
+    preview.webp    10 to 20 seconds, 800 × 450, without sound, under 5 MB
+    *.jpg           four or six pictures from the game, 1280 × 720
 ```
 
 1. Copy the folder of the mod that looks most like the new one, and change its texts and pictures.

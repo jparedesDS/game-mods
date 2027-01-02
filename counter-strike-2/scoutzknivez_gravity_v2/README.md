@@ -41,7 +41,7 @@ There are no bots. If you want them, type `bot_quota 9` in the console once the 
 | **Falling** at 555, 707, 847 and 942 u/s, health lost | 11, 43, 72 and 92 | 12, 44, 73 and 93 |
 | **Breakable walls**, shots they take | 4 and 7 | 4 and 7 |
 
-The walls, the textures and the shadows are the ones from the original map.
+The walls, the textures and the shadows are the ones from the original map, and the desert around it is the real sky of 1.6.
 
 ## What is different
 
